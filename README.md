@@ -2,15 +2,7 @@
 
 <p align="center">
   <a href="https://t.me/bulatruslanovich"><img src="./telegram.svg" height="20" align="middle" alt=""> <b>Telegram</b></a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/BulatRuslanovich?tab=repositories">Все репозитории</a>
 </p>
-
-### Любимые проекты
-
-<img src="./caimack.svg" width="26" align="middle" alt=""> &nbsp;**[Caimack](https://github.com/BulatRuslanovich/caimack)** — музыкальный сервер с плеерами для браузера, ПК и Android.
-
-<img src="./hhbot.svg" width="26" align="middle" alt=""> &nbsp;**[HHBot](https://github.com/BulatRuslanovich/HHBot)** — Telegram-бот, который присылает вакансии с HeadHunter по расписанию.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BulatRuslanovich/BulatRuslanovich/output/snake-dark.svg">
